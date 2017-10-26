@@ -1,3 +1,8 @@
+# CI
+* add tests
+* link to travis
+* check tests and flake on travis
+* auto-deploy to server
 # Train mode
 * Change train to "select from variants" form.
 * Train mode "translate - orig word"
