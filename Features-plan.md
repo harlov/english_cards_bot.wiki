@@ -9,3 +9,6 @@
 # Word stats
    * Add stats for word answers (per user)
    * Use stats on train word selection.
+# Notify inactive user's
+   * add task schedule
+   * add notify task
